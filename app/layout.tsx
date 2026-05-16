@@ -1,5 +1,5 @@
 import "./globals.css";
-import { oswald } from "@/components/fonts";
+import { playfair } from "@/components/fonts";
 import type { Metadata } from "next";
 import { GoogleTagManager } from '@next/third-parties/google'
 
@@ -26,12 +26,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">     
+    <html lang="en" className={playfair.variable}>
       <body className="bg-fixed bg-cover bg-clip-border bg-sam-editor bg-origin-border bg-right-top">
-      
-      <main
-          className={`flex min-h-screen flex-col place-items-center ${oswald.variable} font-sans`}
-        >
+        <main className="flex min-h-screen flex-col place-items-center font-serif">
           <div className="max-w-2xl lg:text-xl font-light px-8 bg-black/60 text-black">{children}</div>
         </main>
       </body>

@@ -19,7 +19,7 @@
 body {
   color: #fff;
   color: rgb(var(--foreground-rgb));
-  
+  font-family: var(--font-playfair), Georgia, serif;
 }
 
 h1 {
@@ -91,4 +91,19 @@ p {
       opacity: 1;
       width: 100%;
   }
+}
+
+@keyframes swipe-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-swipe-in {
+  animation: swipe-in 0.4s ease-out forwards;
 }
