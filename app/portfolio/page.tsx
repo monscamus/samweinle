@@ -18,14 +18,6 @@ const galleryImages = [
     src: "https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=1200&q=80",
     alt: "Creative content editing workspace",
   },
-  {
-    src: "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1200&q=80",
-    alt: "Video camera and film set",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80",
-    alt: "Moody cinematic frame",
-  },
 ];
 
 export default function Portfolio() {
@@ -42,7 +34,7 @@ export default function Portfolio() {
       </div>
 
       <section className="w-full max-w-6xl px-8">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2">
           {galleryImages.map((image) => (
             <div key={image.src} className="overflow-hidden rounded-3xl bg-black/50 shadow-lg shadow-black/40">
               <img
